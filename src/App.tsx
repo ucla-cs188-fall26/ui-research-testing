@@ -16,7 +16,6 @@ import Editor from "./pages/Editor.tsx";
 import Viewer from "./pages/Viewer.tsx";
 import ProfileEditor from "./pages/ProfileEditor";
 import Login from "./pages/Login.tsx";
-
 const navLink = ({ isActive }: { isActive: boolean }) =>
   `text-sm ${isActive ? "font-medium text-gray-900" : "text-gray-600 hover:text-gray-900"}`;
 

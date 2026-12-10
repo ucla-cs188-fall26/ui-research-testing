@@ -167,7 +167,7 @@
 
   &::before,
   &::after {
-    content: '';
+    content: "";
     position: absolute;
     top: -4.5px;
     border: 5px solid transparent;
@@ -181,4 +181,49 @@
     right: 0;
     border-right-color: var(--border);
   }
+}
+
+#header {
+  background-image: url(../assets/dashboardHero.png);
+  background-repeat: no-repeat;
+  height: 600px;
+  margin: 0px;
+  overflow: hidden;
+}
+
+#header h1 {
+  margin: 0px;
+  padding-top: 10px;
+  font-size: 3em;
+  margin: 0px auto;
+  margin-left: 40%;
+  width: 70%;
+  letter-spacing: 0.2em;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: 600;
+  color: #3e5064;
+}
+
+#header div {
+  align-content: center;
+  margin: 0 auto;
+  width: 70%;
+  margin-left: 42%;
+}
+
+#header p {
+  margin: 0px;
+  margin-bottom: 5px;
+  padding: 0px;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+  color: #466282;
+}
+
+#header h3 {
+  margin: 0px;
+  padding-top: 10px;
+  margin-bottom: 10px;
+  letter-spacing: 0.2em;
+  font-weight: bold;
 }
